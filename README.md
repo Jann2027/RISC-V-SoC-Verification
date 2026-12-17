@@ -224,6 +224,4 @@ Known limitations and notes:
 - Add more negative/protocol-stress cases around DMA register accesses and AXI error handling.
 - Add lint, synthesis checks, and FPGA implementation collateral if the project is extended toward FPGA bring-up.
 
-## Resume Summary
 
-Designed and verified a SystemVerilog SoC-style project integrating a minimal RISC-V core, AXI4-style interconnect, AXI SRAM, memory-mapped DMA control registers, and a burst DMA engine. Built directed and UVM self-checking verification with AXI monitors, scoreboard checks, SVA assertions, functional coverage, and Questa/ModelSim coverage evidence.
